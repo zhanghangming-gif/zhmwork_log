@@ -1,0 +1,103 @@
+[0.009s] Invoking command in '/home/zhanghangming/my_robot_ws/build/mt_robot_simulation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhanghangming/my_robot_ws/build/mt_robot_simulation -- -j24 -l24
+[0.031s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.154s] -- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)
+[0.179s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.181s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.186s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.193s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.202s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.229s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.230s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.306s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.354s] -- Found gazebo_ros: 3.9.0 (/opt/ros/humble/share/gazebo_ros/cmake)
+[0.394s] -- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+[0.424s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") 
+[0.426s] -- Looking for ignition-math6 -- found version 6.15.1
+[0.430s] -- Searching for dependencies of ignition-math6
+[0.432s] -- Looking for OGRE...
+[0.437s] -- Found Ogre Ghadamon (1.9.0)
+[0.437s] -- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+[0.446s] -- Looking for OGRE_Paging...
+[0.446s] -- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+[0.446s] -- Looking for OGRE_Terrain...
+[0.446s] -- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+[0.446s] -- Looking for OGRE_Property...
+[0.446s] -- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+[0.446s] -- Looking for OGRE_RTShaderSystem...
+[0.446s] -- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+[0.446s] -- Looking for OGRE_Volume...
+[0.447s] -- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+[0.447s] -- Looking for OGRE_Overlay...
+[0.447s] -- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+[0.509s] -- Looking for ignition-math6 -- found version 6.15.1
+[0.510s] -- Looking for ignition-transport8 -- found version 8.2.1
+[0.510s] -- Searching for dependencies of ignition-transport8
+[0.521s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") 
+[0.528s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[0.532s] -- Checking for module 'libzmq >= 4'
+[0.543s] --   Found libzmq , version 4.3.4
+[0.603s] -- Checking for module 'uuid'
+[0.623s] --   Found uuid, version 2.37.2
+[0.673s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[0.674s] -- Searching for dependencies of ignition-msgs5
+[0.696s] -- Looking for ignition-math6 -- found version 6.15.1
+[0.706s] -- Checking for module 'tinyxml2'
+[0.721s] --   Found tinyxml2, version 9.0.0
+[0.762s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[0.763s] -- Looking for ignition-common3 -- found version 3.14.0
+[0.764s] -- Searching for dependencies of ignition-common3
+[0.764s] -- Looking for dlfcn.h - found
+[0.764s] -- Looking for libdl - found
+[0.786s] -- Searching for <ignition-common3> component [graphics]
+[0.787s] -- Looking for ignition-common3-graphics -- found version 3.14.0
+[0.788s] -- Searching for dependencies of ignition-common3-graphics
+[0.788s] -- Looking for ignition-math6 -- found version 6.15.1
+[0.791s] -- Looking for ignition-fuel_tools4 -- found version 4.4.0
+[0.792s] -- Searching for dependencies of ignition-fuel_tools4
+[0.836s] -- Checking for module 'jsoncpp'
+[0.850s] --   Found jsoncpp, version 1.9.5
+[0.908s] -- Checking for module 'libzip'
+[0.928s] --   Found libzip, version 1.7.3
+[0.966s] -- Looking for ignition-common3 -- found version 3.14.0
+[0.966s] -- Looking for ignition-math6 -- found version 6.15.1
+[0.967s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[0.972s] -- Gazebo version: 11.10
+[0.975s] -- Found gazebo_plugins: 3.9.0 (/opt/ros/humble/share/gazebo_plugins/cmake)
+[1.025s] -- Found robot_state_publisher: 3.0.3 (/opt/ros/humble/share/robot_state_publisher/cmake)
+[1.029s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[1.030s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[1.126s] -- Found xacro: 2.1.1 (/opt/ros/humble/share/xacro/cmake)
+[1.170s] -- Configuring done
+[1.174s] -- Generating done
+[1.176s] -- Build files have been written to: /home/zhanghangming/my_robot_ws/build/mt_robot_simulation
+[1.196s] Invoked command in '/home/zhanghangming/my_robot_ws/build/mt_robot_simulation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhanghangming/my_robot_ws/build/mt_robot_simulation -- -j24 -l24
+[1.205s] Invoking command in '/home/zhanghangming/my_robot_ws/build/mt_robot_simulation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/zhanghangming/my_robot_ws/build/mt_robot_simulation
+[1.213s] -- Install configuration: ""
+[1.213s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/launch
+[1.213s] -- Installing: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/launch/sim.launch.py
+[1.213s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/launch/navigation,launch,py
+[1.213s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/urdf
+[1.213s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/urdf/my_robot_urdf.xacro
+[1.213s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/worlds
+[1.213s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/worlds/my_worlds.world
+[1.214s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/rviz
+[1.214s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/rviz/sim.rviz
+[1.214s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/config
+[1.214s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/config/control.yaml
+[1.214s] -- Installing: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/lib/mt_robot_simulation/auto_drive
+[1.214s] -- Installing: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/ament_index/resource_index/package_run_dependencies/mt_robot_simulation
+[1.214s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/ament_index/resource_index/parent_prefix_path/mt_robot_simulation
+[1.214s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/environment/ament_prefix_path.sh
+[1.215s] -- Installing: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/environment/ament_prefix_path.dsv
+[1.215s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/environment/path.sh
+[1.215s] -- Installing: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/environment/path.dsv
+[1.215s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/local_setup.bash
+[1.215s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/local_setup.sh
+[1.215s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/local_setup.zsh
+[1.215s] -- Installing: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/local_setup.dsv
+[1.216s] -- Installing: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/package.dsv
+[1.216s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/ament_index/resource_index/packages/mt_robot_simulation
+[1.216s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/cmake/mt_robot_simulationConfig.cmake
+[1.216s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/cmake/mt_robot_simulationConfig-version.cmake
+[1.216s] -- Installing: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/package.xml
+[1.220s] Invoked command in '/home/zhanghangming/my_robot_ws/build/mt_robot_simulation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/zhanghangming/my_robot_ws/build/mt_robot_simulation

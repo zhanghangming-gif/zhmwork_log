@@ -1,0 +1,4 @@
+Invoking command in '/home/zhanghangming/my_robot_ws/build/mt_robot_simulation': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/zhanghangming/my_robot_ws/build/mt_robot_simulation -- -j24 -l24
+Invoked command in '/home/zhanghangming/my_robot_ws/build/mt_robot_simulation' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/zhanghangming/my_robot_ws/build/mt_robot_simulation -- -j24 -l24
+Invoking command in '/home/zhanghangming/my_robot_ws/build/mt_robot_simulation': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/zhanghangming/my_robot_ws/build/mt_robot_simulation
+Invoked command in '/home/zhanghangming/my_robot_ws/build/mt_robot_simulation' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/zhanghangming/my_robot_ws/build/mt_robot_simulation

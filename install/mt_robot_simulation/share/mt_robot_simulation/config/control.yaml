@@ -1,0 +1,4 @@
+# 简单的控制配置
+gazebo_ros_control:
+  robot_param: /robot_description
+  control_period: 0.001
