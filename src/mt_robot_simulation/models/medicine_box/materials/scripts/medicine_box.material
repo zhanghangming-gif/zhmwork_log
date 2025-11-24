@@ -1,0 +1,13 @@
+material MedicineBox/Sticker
+{
+    technique
+    {
+        pass
+        {
+            texture_unit
+            {
+                texture textures/yaopin.jpg
+            }
+        }
+    }
+}

@@ -1,0 +1,13 @@
+material FoodBox/Sticker
+{
+    technique
+    {
+        pass
+        {
+            texture_unit
+            {
+                texture textures/shipin.jpg
+            }
+        }
+    }
+}

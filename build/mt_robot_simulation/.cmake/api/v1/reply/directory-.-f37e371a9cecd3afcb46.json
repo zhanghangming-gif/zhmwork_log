@@ -72,7 +72,7 @@
 			{
 				"command" : 5,
 				"file" : 0,
-				"line" : 64,
+				"line" : 65,
 				"parent" : 0
 			},
 			{
@@ -309,6 +309,7 @@
 			"destination" : "lib/mt_robot_simulation",
 			"paths" : 
 			[
+				"scripts/auto_avoid.py",
 				"scripts/teleop_keyboard.py"
 			],
 			"type" : "file"

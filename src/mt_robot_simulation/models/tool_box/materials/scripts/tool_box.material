@@ -1,0 +1,13 @@
+material ToolBox/Sticker
+{
+    technique
+    {
+        pass
+        {
+            texture_unit
+            {
+                texture textures/gongju.jpg
+            }
+        }
+    }
+}

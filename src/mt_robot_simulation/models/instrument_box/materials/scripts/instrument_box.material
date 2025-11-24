@@ -1,0 +1,13 @@
+material InstrumentBox/Sticker
+{
+    technique
+    {
+        pass
+        {
+            texture_unit
+            {
+                texture textures/yiqi.jpg
+            }
+        }
+    }
+}

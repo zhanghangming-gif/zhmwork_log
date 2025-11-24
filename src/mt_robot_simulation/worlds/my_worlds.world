@@ -1,6 +1,6 @@
-<?xml version="1.0"?>
-<sdf version="1.6">
-  <world name="advanced_lab_world">
+<?xml version="1.0" ?>
+<sdf version="1.7">
+  <world name="robocon_task_arena">
     
     <!-- 物理引擎设置 -->
     <physics type="ode">
@@ -10,43 +10,24 @@
       <gravity>0 0 -9.8</gravity>
     </physics>
 
-    <!-- 主光源 -->
-    <light type="directional" name="main_light">
+    <!-- 光照设置 -->
+    <light type="directional" name="sun">
       <cast_shadows>true</cast_shadows>
-      <pose>5 5 10 0 0 0</pose>
-      <diffuse>0.9 0.9 0.9 1</diffuse>
-      <specular>0.3 0.3 0.3 1</specular>
-      <attenuation>
-        <range>100</range>
-        <constant>0.9</constant>
-        <linear>0.01</linear>
-        <quadratic>0.001</quadratic>
-      </attenuation>
+      <pose>0 0 10 0 0 0</pose>
+      <diffuse>0.8 0.8 0.8 1</diffuse>
+      <specular>0.2 0.2 0.2 1</specular>
       <direction>-0.5 0.1 -0.9</direction>
     </light>
 
-    <!-- 辅助光源（天花板灯） -->
-    <light type="point" name="ceiling_light1">
-      <pose>0 0 4 0 0 0</pose>
-      <diffuse>0.8 0.8 1.0 1</diffuse>
-      <specular>0.2 0.2 0.3 1</specular>
-      <attenuation>
-        <range>8</range>
-        <constant>0.5</constant>
-        <linear>0.1</linear>
-        <quadratic>0.01</quadratic>
-      </attenuation>
-    </light>
-
-    <!-- 高级实验室地板（带网格纹理） -->
-    <model name="lab_floor">
+    <!-- 地面 -->
+    <model name="ground_plane">
       <static>true</static>
       <link name="link">
         <collision name="collision">
           <geometry>
             <plane>
               <normal>0 0 1</normal>
-              <size>12 12</size>
+              <size>100 100</size>
             </plane>
           </geometry>
         </collision>
@@ -54,370 +35,357 @@
           <geometry>
             <plane>
               <normal>0 0 1</normal>
-              <size>12 12</size>
+              <size>100 100</size>
             </plane>
           </geometry>
           <material>
-            <ambient>0.7 0.7 0.7 1</ambient>
-            <diffuse>0.8 0.8 0.8 1</diffuse>
+            <ambient>0.9 0.9 0.9 1</ambient>
+            <diffuse>0.9 0.9 0.9 1</diffuse>
             <specular>0.1 0.1 0.1 1</specular>
           </material>
         </visual>
       </link>
     </model>
 
-    <!-- 实验室墙壁（带窗户效果） -->
-    <model name="wall_north">
-      <pose>0 5.5 1.5 0 0 0</pose>
+    <!-- 竞技场围墙 -->
+    <model name="arena_walls">
       <static>true</static>
-      <link name="link">
+      <pose>0 0 0.4 0 0 0</pose>
+      
+      <!-- 后墙 -->
+      <link name="wall_back">
+        <pose>0 3.05 0 0 0 0</pose>
+        <visual name="visual">
+          <geometry><box><size>4.0 0.1 0.8</size></box></geometry>
+          <material>
+            <ambient>0.8745 0.4588 0 1</ambient>
+            <diffuse>0.8745 0.4588 0 1</diffuse>
+          </material>
+        </visual>
         <collision name="collision">
-          <geometry>
-            <box>
-              <size>12 0.2 3</size>
-            </box>
-          </geometry>
+          <geometry><box><size>4.0 0.1 0.8</size></box></geometry>
         </collision>
+      </link>
+      
+      <!-- 前墙 -->
+      <link name="wall_front">
+        <pose>0 -3.05 0 0 0 0</pose>
         <visual name="visual">
-          <geometry>
-            <box>
-              <size>12 0.2 3</size>
-            </box>
-          </geometry>
+          <geometry><box><size>4.0 0.1 0.8</size></box></geometry>
           <material>
-            <ambient>0.6 0.7 0.8 1</ambient>
-            <diffuse>0.7 0.8 0.9 1</diffuse>
-            <specular>0.2 0.2 0.3 1</specular>
+            <ambient>0.8745 0.4588 0 1</ambient>
+            <diffuse>0.8745 0.4588 0 1</diffuse>
           </material>
         </visual>
-      </link>
-    </model>
-
-    <model name="wall_south">
-      <pose>0 -5.5 1.5 0 0 0</pose>
-      <static>true</static>
-      <link name="link">
         <collision name="collision">
-          <geometry>
-            <box>
-              <size>12 0.2 3</size>
-            </box>
-          </geometry>
+          <geometry><box><size>4.0 0.1 0.8</size></box></geometry>
         </collision>
+      </link>
+      
+      <!-- 左墙 -->
+      <link name="wall_left">
+        <pose>-2.05 0 0 0 0 0</pose>
         <visual name="visual">
-          <geometry>
-            <box>
-              <size>12 0.2 3</size>
-            </box>
-          </geometry>
+          <geometry><box><size>0.1 6.2 0.8</size></box></geometry>
           <material>
-            <ambient>0.6 0.7 0.8 1</ambient>
-            <diffuse>0.7 0.8 0.9 1</diffuse>
-            <specular>0.2 0.2 0.3 1</specular>
+            <ambient>0.8745 0.4588 0 1</ambient>
+            <diffuse>0.8745 0.4588 0 1</diffuse>
           </material>
         </visual>
-      </link>
-    </model>
-
-    <model name="wall_east">
-      <pose>5.5 0 1.5 0 0 0</pose>
-      <static>true</static>
-      <link name="link">
         <collision name="collision">
-          <geometry>
-            <box>
-              <size>0.2 11 3</size>
-            </box>
-          </geometry>
+          <geometry><box><size>0.1 6.2 0.8</size></box></geometry>
         </collision>
+      </link>
+      
+      <!-- 右墙 -->
+      <link name="wall_right">
+        <pose>2.05 0 0 0 0 0</pose>
         <visual name="visual">
-          <geometry>
-            <box>
-              <size>0.2 11 3</size>
-            </box>
-          </geometry>
+          <geometry><box><size>0.1 6.2 0.8</size></box></geometry>
           <material>
-            <ambient>0.6 0.7 0.8 1</ambient>
-            <diffuse>0.7 0.8 0.9 1</diffuse>
-            <specular>0.2 0.2 0.3 1</specular>
+            <ambient>0.8745 0.4588 0 1</ambient>
+            <diffuse>0.8745 0.4588 0 1</diffuse>
           </material>
         </visual>
-      </link>
-    </model>
-
-    <model name="wall_west">
-      <pose>-5.5 0 1.5 0 0 0</pose>
-      <static>true</static>
-      <link name="link">
         <collision name="collision">
-          <geometry>
-            <box>
-              <size>0.2 11 3</size>
-            </box>
-          </geometry>
+          <geometry><box><size>0.1 6.2 0.8</size></box></geometry>
         </collision>
-        <visual name="visual">
-          <geometry>
-            <box>
-              <size>0.2 11 3</size>
-            </box>
-          </geometry>
-          <material>
-            <ambient>0.6 0.7 0.8 1</ambient>
-            <diffuse>0.7 0.8 0.9 1</diffuse>
-            <specular>0.2 0.2 0.3 1</specular>
-          </material>
-        </visual>
       </link>
     </model>
 
-    <!-- 实验桌1 -->
-    <model name="lab_table1">
-      <pose>2 1 0.4 0 0 0</pose>
+    <!-- 减速带 -->
+    <model name="speed_bump">
       <static>true</static>
+      <pose>0 0.5 0.025 0 0 0</pose>
       <link name="link">
+        <visual name="visual">
+          <geometry><box><size>4.0 0.3 0.05</size></box></geometry>
+          <material>
+            <ambient>0.8745 0.4588 0 1</ambient>
+            <diffuse>0.8745 0.4588 0 1</diffuse>
+          </material>
+        </visual>
         <collision name="collision">
-          <geometry>
-            <box>
-              <size>1.5 0.8 0.8</size>
-            </box>
-          </geometry>
+          <geometry><box><size>4.0 0.3 0.05</size></box></geometry>
         </collision>
-        <visual name="visual">
-          <geometry>
-            <box>
-              <size>1.5 0.8 0.8</size>
-            </box>
-          </geometry>
-          <material>
-            <ambient>0.4 0.3 0.2 1</ambient>
-            <diffuse>0.5 0.4 0.3 1</diffuse>
-            <specular>0.1 0.1 0.1 1</specular>
-          </material>
-        </visual>
       </link>
     </model>
 
-    <!-- 实验桌2 -->
-    <model name="lab_table2">
-      <pose>-2 -1 0.4 0 0 1.57</pose>
+    <!-- 返回区域标记 -->
+    <model name="return_zone_green_food">
       <static>true</static>
+      <pose>1.2 2.4 0.001 0 0 0</pose>
       <link name="link">
+        <visual name="visual">
+          <geometry><box><size>0.4 0.4 0.002</size></box></geometry>
+          <material>
+            <ambient>0.4588 0.7412 0.2588 1</ambient>
+            <diffuse>0.4588 0.7412 0.2588 1</diffuse>
+          </material>
+        </visual>
         <collision name="collision">
-          <geometry>
-            <box>
-              <size>1.2 0.6 0.8</size>
-            </box>
-          </geometry>
+          <geometry><box><size>0.4 0.4 0.002</size></box></geometry>
         </collision>
-        <visual name="visual">
-          <geometry>
-            <box>
-              <size>1.2 0.6 0.8</size>
-            </box>
-          </geometry>
-          <material>
-            <ambient>0.3 0.3 0.4 1</ambient>
-            <diffuse>0.4 0.4 0.5 1</diffuse>
-            <specular>0.1 0.1 0.1 1</specular>
-          </material>
-        </visual>
       </link>
     </model>
 
-    <!-- 圆柱体障碍物 -->
-    <model name="obstacle_cylinder1">
-      <pose>-1 2 0.3 0 0 0</pose>
+    <model name="return_zone_gray_tools">
       <static>true</static>
+      <pose>0.4 2.4 0.001 0 0 0</pose>
       <link name="link">
+        <visual name="visual">
+          <geometry><box><size>0.4 0.4 0.002</size></box></geometry>
+          <material>
+            <ambient>0.5 0.5 0.5 1</ambient>
+            <diffuse>0.5 0.5 0.5 1</diffuse>
+          </material>
+        </visual>
         <collision name="collision">
-          <geometry>
-            <cylinder>
-              <radius>0.25</radius>
-              <length>0.6</length>
-            </cylinder>
-          </geometry>
+          <geometry><box><size>0.4 0.4 0.002</size></box></geometry>
         </collision>
-        <visual name="visual">
-          <geometry>
-            <cylinder>
-              <radius>0.25</radius>
-              <length>0.6</length>
-            </cylinder>
-          </geometry>
-          <material>
-            <ambient>0.9 0.2 0.2 1</ambient>
-            <diffuse>0.9 0.2 0.2 1</diffuse>
-            <specular>0.3 0.1 0.1 1</specular>
-          </material>
-        </visual>
       </link>
     </model>
 
-    <model name="obstacle_cylinder2">
-      <pose>1 -2 0.3 0 0 0</pose>
+    <model name="return_zone_blue_instrument">
       <static>true</static>
+      <pose>-0.4 2.4 0.001 0 0 0</pose>
       <link name="link">
+        <visual name="visual">
+          <geometry><box><size>0.4 0.4 0.002</size></box></geometry>
+          <material>
+            <ambient>0.1804 0.3294 0.6314 1</ambient>
+            <diffuse>0.1804 0.3294 0.6314 1</diffuse>
+          </material>
+        </visual>
         <collision name="collision">
-          <geometry>
-            <cylinder>
-              <radius>0.15</radius>
-              <length>0.4</length>
-            </cylinder>
-          </geometry>
+          <geometry><box><size>0.4 0.4 0.002</size></box></geometry>
         </collision>
-        <visual name="visual">
-          <geometry>
-            <cylinder>
-              <radius>0.15</radius>
-              <length>0.4</length>
-            </cylinder>
-          </geometry>
-          <material>
-            <ambient>0.2 0.2 0.9 1</ambient>
-            <diffuse>0.2 0.2 0.9 1</diffuse>
-            <specular>0.1 0.1 0.3 1</specular>
-          </material>
-        </visual>
       </link>
     </model>
 
-    <!-- 立方体障碍物 -->
-    <model name="obstacle_cube1">
-      <pose>3 0 0.2 0 0 0.78</pose>
+    <model name="return_zone_red_medicine">
       <static>true</static>
+      <pose>-1.2 2.4 0.001 0 0 0</pose>
       <link name="link">
+        <visual name="visual">
+          <geometry><box><size>0.4 0.4 0.002</size></box></geometry>
+          <material>
+            <ambient>0.7843 0.1137 0.1922 1</ambient>
+            <diffuse>0.7843 0.1137 0.1922 1</diffuse>
+          </material>
+        </visual>
         <collision name="collision">
-          <geometry>
-            <box>
-              <size>0.4 0.4 0.4</size>
-            </box>
-          </geometry>
+          <geometry><box><size>0.4 0.4 0.002</size></box></geometry>
         </collision>
-        <visual name="visual">
-          <geometry>
-            <box>
-              <size>0.4 0.4 0.4</size>
-            </box>
-          </geometry>
-          <material>
-            <ambient>0.2 0.7 0.2 1</ambient>
-            <diffuse>0.2 0.7 0.2 1</diffuse>
-            <specular>0.1 0.3 0.1 1</specular>
-          </material>
-        </visual>
       </link>
     </model>
 
-    <model name="obstacle_cube2">
-      <pose>-3 0 0.15 0 0 -0.5</pose>
+    <!-- 生成点标记 -->
+    <model name="spawn_zones_markers">
       <static>true</static>
+      
+      <!-- 第一行生成点 -->
+      <link name="spawn_1_1">
+        <pose>-1.2 -0.95 0.0005 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.25 0.25 0.001</size></box></geometry>
+          <material>
+            <ambient>0.2 0.2 0.2 1</ambient>
+            <diffuse>0.2 0.2 0.2 1</diffuse>
+          </material>
+        </visual>
+        <collision name="c">
+          <geometry><box><size>0.25 0.25 0.001</size></box></geometry>
+        </collision>
+      </link>
+      
+      <link name="spawn_1_2">
+        <pose>-0.4 -0.95 0.0005 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.25 0.25 0.001</size></box></geometry>
+          <material>
+            <ambient>0.2 0.2 0.2 1</ambient>
+            <diffuse>0.2 0.2 0.2 1</diffuse>
+          </material>
+        </visual>
+        <collision name="c">
+          <geometry><box><size>0.25 0.25 0.001</size></box></geometry>
+        </collision>
+      </link>
+      
+      <link name="spawn_1_3">
+        <pose>0.4 -0.95 0.0005 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.25 0.25 0.001</size></box></geometry>
+          <material>
+            <ambient>0.2 0.2 0.2 1</ambient>
+            <diffuse>0.2 0.2 0.2 1</diffuse>
+          </material>
+        </visual>
+        <collision name="c">
+          <geometry><box><size>0.25 0.25 0.001</size></box></geometry>
+        </collision>
+      </link>
+      
+      <link name="spawn_1_4">
+        <pose>1.2 -0.95 0.0005 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.25 0.25 0.001</size></box></geometry>
+          <material>
+            <ambient>0.2 0.2 0.2 1</ambient>
+            <diffuse>0.2 0.2 0.2 1</diffuse>
+          </material>
+        </visual>
+        <collision name="c">
+          <geometry><box><size>0.25 0.25 0.001</size></box></geometry>
+        </collision>
+      </link>
+      
+      <!-- 第二行生成点 -->
+      <link name="spawn_2_1">
+        <pose>-1.2 -1.55 0.0005 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.25 0.25 0.001</size></box></geometry>
+          <material>
+            <ambient>0.2 0.2 0.2 1</ambient>
+            <diffuse>0.2 0.2 0.2 1</diffuse>
+          </material>
+        </visual>
+        <collision name="c">
+          <geometry><box><size>0.25 0.25 0.001</size></box></geometry>
+        </collision>
+      </link>
+      
+      <link name="spawn_2_2">
+        <pose>-0.4 -1.55 0.0005 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.25 0.25 0.001</size></box></geometry>
+          <material>
+            <ambient>0.2 0.2 0.2 1</ambient>
+            <diffuse>0.2 0.2 0.2 1</diffuse>
+          </material>
+        </visual>
+        <collision name="c">
+          <geometry><box><size>0.25 0.25 0.001</size></box></geometry>
+        </collision>
+      </link>
+      
+      <link name="spawn_2_3">
+        <pose>0.4 -1.55 0.0005 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.25 0.25 0.001</size></box></geometry>
+          <material>
+            <ambient>0.2 0.2 0.2 1</ambient>
+            <diffuse>0.2 0.2 0.2 1</diffuse>
+          </material>
+        </visual>
+        <collision name="c">
+          <geometry><box><size>0.25 0.25 0.001</size></box></geometry>
+        </collision>
+      </link>
+      
+      <link name="spawn_2_4">
+        <pose>1.2 -1.55 0.0005 0 0 0</pose>
+        <visual name="v">
+          <geometry><box><size>0.25 0.25 0.001</size></box></geometry>
+          <material>
+            <ambient>0.2 0.2 0.2 1</ambient>
+            <diffuse>0.2 0.2 0.2 1</diffuse>
+          </material>
+        </visual>
+        <collision name="c">
+          <geometry><box><size>0.25 0.25 0.001</size></box></geometry>
+        </collision>
+      </link>
+    </model>
+
+    <!-- 起始区标记 -->
+    <model name="start_zone_marker">
+      <static>true</static>
+      <pose>0 -3.55 0.0005 0 0 0</pose>
       <link name="link">
+        <visual name="visual">
+          <geometry><box><size>1.0 1.0 0.001</size></box></geometry>
+          <material>
+            <ambient>0.2 0.2 0.2 1</ambient>
+            <diffuse>0.2 0.2 0.2 1</diffuse>
+          </material>
+        </visual>
         <collision name="collision">
-          <geometry>
-            <box>
-              <size>0.3 0.3 0.3</size>
-            </box>
-          </geometry>
+          <geometry><box><size>1.0 1.0 0.001</size></box></geometry>
         </collision>
-        <visual name="visual">
-          <geometry>
-            <box>
-              <size>0.3 0.3 0.3</size>
-            </box>
-          </geometry>
-          <material>
-            <ambient>0.8 0.6 0.2 1</ambient>
-            <diffuse>0.9 0.7 0.3 1</diffuse>
-            <specular>0.3 0.2 0.1 1</specular>
-          </material>
-        </visual>
       </link>
     </model>
 
-    <!-- 球体障碍物 -->
-    <model name="obstacle_sphere1">
-      <pose>0 3 0.2 0 0 0</pose>
-      <static>true</static>
-      <link name="link">
-        <collision name="collision">
-          <geometry>
-            <sphere>
-              <radius>0.2</radius>
-            </sphere>
-          </geometry>
-        </collision>
-        <visual name="visual">
-          <geometry>
-            <sphere>
-              <radius>0.2</radius>
-            </sphere>
-          </geometry>
-          <material>
-            <ambient>0.8 0.4 0.8 1</ambient>
-            <diffuse>0.9 0.5 0.9 1</diffuse>
-            <specular>0.3 0.1 0.3 1</specular>
-          </material>
-        </visual>
-      </link>
-    </model>
+    <!-- 可交互物体 - 第一行 -->
+    <include>
+      <uri>model://food_box</uri>
+      <name>food_box_1</name>
+      <pose>-1.2 -0.95 0 0 0 0</pose>
+    </include>
 
-    <!-- 路径标记（用于导航测试） -->
-    <model name="path_marker1">
-      <pose>0 0 0.01 0 0 0</pose>
-      <static>true</static>
-      <link name="link">
-        <visual name="visual">
-          <geometry>
-            <box>
-              <size>0.5 0.1 0.02</size>
-            </box>
-          </geometry>
-          <material>
-            <ambient>0.9 0.9 0.5 1</ambient>
-            <diffuse>1.0 1.0 0.6 1</diffuse>
-          </material>
-        </visual>
-      </link>
-    </model>
+    <include>
+      <uri>model://tool_box</uri>
+      <name>tool_box_1</name>
+      <pose>-0.4 -0.95 0 0 0 0</pose>
+    </include>
 
-    <model name="path_marker2">
-      <pose>2 2 0.01 0 0 0.78</pose>
-      <static>true</static>
-      <link name="link">
-        <visual name="visual">
-          <geometry>
-            <box>
-              <size>0.3 0.1 0.02</size>
-            </box>
-          </geometry>
-          <material>
-            <ambient>0.9 0.9 0.5 1</ambient>
-            <diffuse>1.0 1.0 0.6 1</diffuse>
-          </material>
-        </visual>
-      </link>
-    </model>
+    <include>
+      <uri>model://instrument_box</uri>
+      <name>instrument_box_1</name>
+      <pose>0.4 -0.95 0 0 0 0</pose>
+    </include>
 
-    <!-- 目标点标记 -->
-    <model name="goal_marker">
-      <pose>-2 3 0.02 0 0 0</pose>
-      <static>true</static>
-      <link name="link">
-        <visual name="visual">
-          <geometry>
-            <cylinder>
-              <radius>0.15</radius>
-              <length>0.04</length>
-            </cylinder>
-          </geometry>
-          <material>
-            <ambient>0.2 0.8 0.2 1</ambient>
-            <diffuse>0.3 0.9 0.3 1</diffuse>
-          </material>
-        </visual>
-      </link>
-    </model>
+    <include>
+      <uri>model://medicine_box</uri>
+      <name>medicine_box_1</name>
+      <pose>1.2 -0.95 0 0 0 0</pose>
+    </include>
+
+    <!-- 可交互物体 - 第二行 -->
+    <include>
+      <uri>model://food_box</uri>
+      <name>food_box_2</name>
+      <pose>-1.2 -1.55 0 0 0 0</pose>
+    </include>
+
+    <include>
+      <uri>model://tool_box</uri>
+      <name>tool_box_2</name> 
+      <pose>-0.4 -1.55 0 0 0 0</pose>
+    </include>
+
+    <include>
+      <uri>model://instrument_box</uri>
+      <name >instrument_box_2</name>
+      <pose>0.4 -1.55 0 0 0 0</pose>
+    </include>
+
+    <include>
+      <uri>model://medicine_box</uri>
+      <name>medicine_box_2</name>
+      <pose>1.2 -1.55 0 0 0 0</pose>
+    </include>
 
   </world>
 </sdf>

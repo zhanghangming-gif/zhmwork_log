@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<sdf version="1.6">
+  <model name="medicine_box">
+    <static>true</static>
+    <link name="link">
+      <pose>0 0 0.125 0 0 0</pose>
+      <visual name="body_visual">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.25 0.25 0.25</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.7843 0.1137 0.1922 1</ambient>
+          <diffuse>0.7843 0.1137 0.1922 1</diffuse>
+        </material>
+      </visual>
+
+      <!-- 顶面贴纸 -->
+      <visual name="sticker_top">
+        <pose>0 0 0.126 0 0 0</pose>
+        <geometry>
+          <plane>
+            <size>0.25 0.25</size>
+          </plane>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://medicine_box/materials/scripts</uri>
+            <name>MedicineBox/Sticker</name>
+          </script>
+        </material>
+      </visual>
+      <collision name="collision">
+        <geometry>
+          <box>
+            <size>0.25 0.25 0.25</size>
+          </box>
+        </geometry>
+      </collision>
+    </link>
+  </model>
+</sdf>

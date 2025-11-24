@@ -63,7 +63,10 @@ if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/mt_robot_simulation" TYPE PROGRAM FILES "/home/zhanghangming/my_robot_ws/src/mt_robot_simulation/scripts/teleop_keyboard.py")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/mt_robot_simulation" TYPE PROGRAM FILES
+    "/home/zhanghangming/my_robot_ws/src/mt_robot_simulation/scripts/auto_avoid.py"
+    "/home/zhanghangming/my_robot_ws/src/mt_robot_simulation/scripts/teleop_keyboard.py"
+    )
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)

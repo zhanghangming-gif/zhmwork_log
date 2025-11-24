@@ -4,6 +4,7 @@
 /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/worlds/my_worlds.world
 /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/rviz/sim.rviz
 /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/config/control.yaml
+/home/zhanghangming/my_robot_ws/install/mt_robot_simulation/lib/mt_robot_simulation/auto_avoid.py
 /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/lib/mt_robot_simulation/teleop_keyboard.py
 /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/ament_index/resource_index/package_run_dependencies/mt_robot_simulation
 /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/ament_index/resource_index/parent_prefix_path/mt_robot_simulation

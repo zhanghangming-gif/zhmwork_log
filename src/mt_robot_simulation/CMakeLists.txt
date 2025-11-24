@@ -56,6 +56,7 @@ endif()
 # 安装 Python 可执行脚本（最小自动驾驶示例）
 if(EXISTS ${CMAKE_CURRENT_SOURCE_DIR}/scripts)
   install(PROGRAMS
+    scripts/auto_avoid.py
     scripts/teleop_keyboard.py
     DESTINATION lib/${PROJECT_NAME}
   )

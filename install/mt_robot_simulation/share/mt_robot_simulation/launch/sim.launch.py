@@ -1,7 +1,7 @@
 import os
 from ament_index_python.packages import get_package_share_directory
 from launch import LaunchDescription
-from launch.actions import IncludeLaunchDescription, TimerAction, ExecuteProcess
+from launch.actions import IncludeLaunchDescription, TimerAction
 from launch.launch_description_sources import PythonLaunchDescriptionSource
 from launch.substitutions import Command, PathJoinSubstitution
 from launch_ros.actions import Node
@@ -59,13 +59,21 @@ def generate_launch_description():
         output='screen'
     )
 
-    # 启动键盘控制节点（关键添加！）
-    keyboard_node = Node(
+    # 启动自动避障节点（替换键盘控制）
+    auto_avoid_node = Node(
         package='mt_robot_simulation',
-        executable='teleop_keyboard.py',
-        name='teleop_keyboard',
+        executable='auto_avoid.py',  # 确保这个文件存在且可执行
+        name='auto_avoid',
         output='screen',
-        prefix='xterm -e',  # 在新终端窗口中运行，这样键盘输入才能正常工作
+        parameters=[{
+            'forward_speed': 0.6,
+            'turn_speed': 1.0,
+            'min_distance': 0.6,
+            'front_angle_deg': 30.0,
+            'side_angle_deg': 90.0,
+            'rate_hz': 10.0,
+            'hysteresis': 0.15
+        }]
     )
 
     # 延迟生成实体
@@ -78,6 +86,6 @@ def generate_launch_description():
         gazebo_launch,
         robot_state_publisher_node,
         rviz2_node,
-        keyboard_node,  # 添加键盘控制节点
+        auto_avoid_node,  
         delayed_spawn,
     ])
