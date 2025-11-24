@@ -4,27 +4,21 @@
     <static>true</static>
     <link name="link">
       <pose>0 0 0.125 0 0 0</pose>
+      
+      <!-- 盒子主体 -->
       <visual name="body_visual">
-        <pose>0 0 0 0 0 0</pose>
-        <geometry>
-          <box>
-            <size>0.25 0.25 0.25</size>
-          </box>
-        </geometry>
+        <geometry><box><size>0.25 0.25 0.25</size></box></geometry>
         <material>
           <ambient>0.1804 0.3294 0.6314 1</ambient>
           <diffuse>0.1804 0.3294 0.6314 1</diffuse>
         </material>
       </visual>
 
-      <!-- 顶面贴纸 -->
+      <!-- 六面贴纸 -->
+      <!-- 顶面 (+Z) -->
       <visual name="sticker_top">
         <pose>0 0 0.126 0 0 0</pose>
-        <geometry>
-          <plane>
-            <size>0.25 0.25</size>
-          </plane>
-        </geometry>
+        <geometry><box><size>0.23 0.23 0.001</size></box></geometry>
         <material>
           <script>
             <uri>model://instrument_box/materials/scripts</uri>
@@ -32,12 +26,69 @@
           </script>
         </material>
       </visual>
+
+      <!-- 底面 (-Z) -->
+      <visual name="sticker_bottom">
+        <pose>0 0 0.1255 0 0 0</pose>
+        <geometry><box><size>0.23 0.23 0.001</size></box></geometry>
+        <material>
+          <script>
+            <uri>model://instrument_box/materials/scripts</uri>
+            <name>InstrumentBox/Sticker</name>
+          </script>
+        </material>
+      </visual>
+
+      <!-- 前面 (+Y) -->
+      <visual name="sticker_front">
+        <pose>0 0.126 0 0 0 0</pose>
+        <geometry><box><size>0.23 0.001 0.23</size></box></geometry>
+        <material>
+          <script>
+            <uri>model://instrument_box/materials/scripts</uri>
+            <name>InstrumentBox/Sticker</name>
+          </script>
+        </material>
+      </visual>
+
+      <!-- 后面 (-Y) -->
+      <visual name="sticker_back">
+        <pose>0 -0.126 0 0 0 0</pose>
+        <geometry><box><size>0.23 0.001 0.23</size></box></geometry>
+        <material>
+          <script>
+            <uri>model://instrument_box/materials/scripts</uri>
+            <name>InstrumentBox/Sticker</name>
+          </script>
+        </material>
+      </visual>
+
+      <!-- 右面 (+X) -->
+      <visual name="sticker_right">
+        <pose>0.126 0 0 0 0 0</pose>
+        <geometry><box><size>0.001 0.23 0.23</size></box></geometry>
+        <material>
+          <script>
+            <uri>model://instrument_box/materials/scripts</uri>
+            <name>InstrumentBox/Sticker</name>
+          </script>
+        </material>
+      </visual>
+
+      <!-- 左面 (-X) -->
+      <visual name="sticker_left">
+        <pose>-0.126 0 0 0 0 0</pose>
+        <geometry><box><size>0.001 0.23 0.23</size></box></geometry>
+        <material>
+          <script>
+            <uri>model://instrument_box/materials/scripts</uri>
+            <name>InstrumentBox/Sticker</name>
+          </script>
+        </material>
+      </visual>
+
       <collision name="collision">
-        <geometry>
-          <box>
-            <size>0.25 0.25 0.25</size>
-          </box>
-        </geometry>
+        <geometry><box><size>0.25 0.25 0.25</size></box></geometry>
       </collision>
     </link>
   </model>

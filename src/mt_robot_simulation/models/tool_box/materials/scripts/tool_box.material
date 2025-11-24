@@ -1,12 +1,21 @@
+// instrument_box.material 修正后
 material ToolBox/Sticker
 {
     technique
     {
         pass
         {
+            // 关闭光照，确保贴纸显示原色
+            lighting off
+            
             texture_unit
             {
-                texture textures/gongju.jpg
+                // 关键修改：使用相对路径或完整路径
+                texture ../textures/gongju.jpg  
+                
+                // 添加纹理过滤设置
+                filtering trilinear
+                max_anisotropy 16
             }
         }
     }

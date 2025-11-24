@@ -4,6 +4,8 @@
     <static>true</static>
     <link name="link">
       <pose>0 0 0.125 0 0 0</pose>
+      
+      <!-- 盒子主体（绿色） -->
       <visual name="body_visual">
         <pose>0 0 0 0 0 0</pose>
         <geometry>
@@ -17,13 +19,12 @@
         </material>
       </visual>
 
-      <!-- 顶面贴纸 -->
+      <!-- 六面贴纸：使用薄盒代替 plane，以便支持完整纹理映射 -->
+      <!-- 顶面 (+Z方向) -->
       <visual name="sticker_top">
         <pose>0 0 0.126 0 0 0</pose>
         <geometry>
-          <plane>
-            <size>0.25 0.25</size>
-          </plane>
+          <box><size>0.23 0.23 0.001</size></box>
         </geometry>
         <material>
           <script>
@@ -32,11 +33,80 @@
           </script>
         </material>
       </visual>
+
+      <!-- 底面 (-Z方向) -->
+      <visual name="sticker_bottom">
+        <pose>0 0 0.124 0 0 0</pose>
+        <geometry>
+          <box><size>0.23 0.23 0.001</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://food_box/materials/scripts</uri>
+            <name>FoodBox/Sticker</name>
+          </script>
+        </material>
+      </visual>
+
+      <!-- 前面 (+Y方向) -->
+      <visual name="sticker_front">
+        <pose>0 0.126 0 0 0 0</pose>
+        <geometry>
+          <box><size>0.23 0.001 0.23</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://food_box/materials/scripts</uri>
+            <name>FoodBox/Sticker</name>
+          </script>
+        </material>
+      </visual>
+
+      <!-- 后面 (-Y方向) -->
+      <visual name="sticker_back">
+        <pose>0 -0.126 0 0 0 0</pose>
+        <geometry>
+          <box><size>0.23 0.001 0.23</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://food_box/materials/scripts</uri>
+            <name>FoodBox/Sticker</name>
+          </script>
+        </material>
+      </visual>
+
+      <!-- 右面 (+X方向) -->
+      <visual name="sticker_right">
+        <pose>0.126 0 0 0 0 0</pose>
+        <geometry>
+          <box><size>0.001 0.23 0.23</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://food_box/materials/scripts</uri>
+            <name>FoodBox/Sticker</name>
+          </script>
+        </material>
+      </visual>
+
+      <!-- 左面 (-X方向) -->
+      <visual name="sticker_left">
+        <pose>-0.126 0 0 0 0 0</pose>
+        <geometry>
+          <box><size>0.001 0.23 0.23</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://food_box/materials/scripts</uri>
+            <name>FoodBox/Sticker</name>
+          </script>
+        </material>
+      </visual>
+
       <collision name="collision">
         <geometry>
-          <box>
-            <size>0.25 0.25 0.25</size>
-          </box>
+          <box><size>0.25 0.25 0.25</size></box>
         </geometry>
       </collision>
     </link>

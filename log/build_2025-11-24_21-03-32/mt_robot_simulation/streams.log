@@ -1,0 +1,33 @@
+[0.008s] Invoking command in '/home/zhanghangming/my_robot_ws/build/mt_robot_simulation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhanghangming/my_robot_ws/build/mt_robot_simulation -- -j24 -l24
+[0.047s] Invoked command in '/home/zhanghangming/my_robot_ws/build/mt_robot_simulation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhanghangming/my_robot_ws/build/mt_robot_simulation -- -j24 -l24
+[0.054s] Invoking command in '/home/zhanghangming/my_robot_ws/build/mt_robot_simulation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/zhanghangming/my_robot_ws/build/mt_robot_simulation
+[0.059s] -- Install configuration: ""
+[0.059s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/launch
+[0.059s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/launch/sim.launch.py
+[0.059s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/launch/navigation,launch,py
+[0.059s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/urdf
+[0.059s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/urdf/my_robot_urdf.xacro
+[0.060s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/worlds
+[0.060s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/worlds/my_worlds.world
+[0.060s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/rviz
+[0.060s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/rviz/sim.rviz
+[0.060s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/config
+[0.060s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/config/control.yaml
+[0.060s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/lib/mt_robot_simulation/auto_avoid.py
+[0.060s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/lib/mt_robot_simulation/teleop_keyboard.py
+[0.060s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/ament_index/resource_index/package_run_dependencies/mt_robot_simulation
+[0.060s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/ament_index/resource_index/parent_prefix_path/mt_robot_simulation
+[0.060s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/environment/ament_prefix_path.sh
+[0.060s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/environment/ament_prefix_path.dsv
+[0.060s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/environment/path.sh
+[0.060s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/environment/path.dsv
+[0.060s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/local_setup.bash
+[0.060s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/local_setup.sh
+[0.060s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/local_setup.zsh
+[0.060s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/local_setup.dsv
+[0.060s] -- Installing: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/package.dsv
+[0.060s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/ament_index/resource_index/packages/mt_robot_simulation
+[0.060s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/cmake/mt_robot_simulationConfig.cmake
+[0.060s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/cmake/mt_robot_simulationConfig-version.cmake
+[0.060s] -- Up-to-date: /home/zhanghangming/my_robot_ws/install/mt_robot_simulation/share/mt_robot_simulation/package.xml
+[0.061s] Invoked command in '/home/zhanghangming/my_robot_ws/build/mt_robot_simulation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/zhanghangming/my_robot_ws/build/mt_robot_simulation
